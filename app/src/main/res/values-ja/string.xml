@@ -1,0 +1,7 @@
+<resources>
+    <string name="product_title">ワイヤレス ノイズキャンセリング ヘッドホン Pro</string>
+    <string name="product_desc">アクティブノイズキャンセリング搭載、最大30時間再生。海外発送対応。</string>
+    <string name="label_price">現地価格：%1$s</string>
+    <string name="label_ship_time">発送予定日時：%1$s</string>
+    <string name="switch_language_title">アプリ言語を切り替え（RTL対応）</string>
+</resources>

@@ -1,0 +1,7 @@
+<resources>
+    <string name="product_title">سماعات لاسلكية عازلة للضوضاء برو</string>
+    <string name="product_desc">عزل نشط للضوضاء مع بطارية تدوم 30 ساعة. شحن عالمي مباشر.</string>
+    <string name="label_price">السعر المحلي: %1$s</string>
+    <string name="label_ship_time">وقت الشحن المتوقع: %1$s</string>
+    <string name="switch_language_title">تغيير لغة التطبيق (يدعم RTL)</string>
+</resources>

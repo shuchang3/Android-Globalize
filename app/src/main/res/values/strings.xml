@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name" translatable="false">Android-globlized</string>
+    <string name="product_title">无线降噪耳机 Pro</string>
+    <string name="product_desc">支持主动降噪与 30 小时超长续航，全球直邮。</string>
+    <string name="label_price">本地化价格：%1$s</string>
+    <string name="label_ship_time">预计发货时间：%1$s</string>
+    <string name="switch_language_title">切换应用语言（支持 RTL 镜像）</string>
+</resources>

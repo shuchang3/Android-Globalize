@@ -1,0 +1,7 @@
+<resources>
+    <string name="product_title">Wireless ANC Headphones Pro</string>
+    <string name="product_desc">Active noise cancellation with 30-hour battery life. Worldwide shipping.</string>
+    <string name="label_price">Localized Price: %1$s</string>
+    <string name="label_ship_time">Est. Dispatch Time: %1$s</string>
+    <string name="switch_language_title">Switch App Language (RTL Supported)</string>
+</resources>
